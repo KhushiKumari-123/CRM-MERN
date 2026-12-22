@@ -39,7 +39,8 @@ To get started with the CRM Project:
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/HarishVinayagamoorthy/CRM-MERN
+  git clone https://github.com/KhushiKumari-123/CRM-MERN.git 
+  ```
 
 
 
