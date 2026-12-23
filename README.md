@@ -42,6 +42,8 @@ To get started with the CRM Project:
   git clone https://github.com/KhushiKumari-123/CRM-MERN.git 
   ```
 
+2. Set `VITE_API_URL` to the address of the Express API (in Netlify's environment variables, or in a local `.env` file), then rebuild. While it is not set, the app runs in demo mode on sample data.
+
 
 
 - **Admin Email:** admin@gmail.com

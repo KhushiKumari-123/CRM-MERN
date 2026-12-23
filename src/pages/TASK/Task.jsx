@@ -27,11 +27,9 @@ const Task = () => {
     <div className="container ">
       <div className="row">
         <div className="col-md-12">
-          {/* <div className="mt-5 d-flex me-4 justify-content-end">
-      
-          /
-          <TaskForm refreshTasks={refreshTasks} />
-          </div> */}
+          <div className="mt-5 d-flex me-4 justify-content-end">
+            <TaskForm refreshTasks={refreshTasks} />
+          </div>
 
           <TaskList tasks={tasks} />
         </div>
