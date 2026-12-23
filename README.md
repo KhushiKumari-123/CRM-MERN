@@ -5,7 +5,7 @@ Welcome to our CRM (Customer Relationship Management) Project built with the MER
 ## Overview
 
 This project implements a comprehensive CRM solution with role-based authentication, offering both Admin and User Dashboards for managing customer relationships, tickets, and tasks.
-
+**Live Demo:** https://crm-mern-sjrz.netlify.app/ (Demo mode: `admin@example.com` or `user@example.com` with any password)
 ## Features
 
 ### Admin Dashboard
@@ -47,8 +47,6 @@ To get started with the CRM Project:
 
 
 - **Admin Email:** admin@gmail.com
-- **Admin Password:**@Password123
-
+- **Admin Password:** @Password123
 - **User Email:** user@gmail.com
-- **User Password:**@Password123
-   
+- **User Password:** @Password123
